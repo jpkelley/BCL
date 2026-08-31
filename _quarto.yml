@@ -6,7 +6,7 @@ website:
   title: ""
   favicon: "images/favicon_io/favicon.ico"
   navbar:
-    logo: "images/headers/nav_logo.png"
+    logo: "images/headers/nav_logo2.png"
     right:
       - href: index.qmd
         text: home

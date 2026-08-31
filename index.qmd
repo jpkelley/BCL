@@ -19,29 +19,14 @@ The Behavioral Complexity Lab studies how animals sense, communicate, and make d
 
 ::: {.callout-tip icon=false collapse=false}
 ## News from the lab
-
-**[06/2026]** PI Kelley receives a **$20k NASA Faculty Research Initiation Grant** for research on causal modeling of remotely sensed behavioral networks in Panama!
-
----
-
-**[04/2026]** Lots of big development for Zach Holmes (PhD student) this month! First, Zach successfully defended his PhD proposal. He gave a wonderful talk about an ambitious project and then defended his proposal (fielding questions about proposed analysis that I've never seen asked of other students)! Zach also **received a $4,000 Biodiversity Graduate Student Research Enhancement Grant** to study the role of acoustic information on bird-plant interactions in Hawaii! Congratulations! And then, he tells me that three papers that were co-authored were recently published; these papers are ones he worked on during his MS degree at University of Florida:
-
-* [Use of Nest Boxes by Eastern Bluebirds in Rural South-Central Florida](articles/nonlab/Meliane_etal_2026b.pdf)
-* [Nocturnal at Noon? Addressing False Positives in Activity Pattern Data](articles/nonlab/Meliane_etal_2026a.pdf)
-* [How wildlife respond to tropical cyclones: short-term tactics and long-term impacts](articles/nonlab/Koen_etal_2026.pdf)
-
----
-
-**[03/2026]** Michael Castaño (MS student) **successfully defends in Master's Thesis** and will be graduating this semester! Way to go, Michael! Congratulations!!!!
-
----
-
-**[01/2026]** Zach Holmes (PhD student) **receives word from Titley Scientific that they will support his work** deploying recording units at his field site in Hawaii. Congratulations!
+- **[08/2026]** The lab has changed its name to the Behavioral Complexity and Causality Lab to better reflect our research approach.
+- **[07/2026]** PI Kelley receives WyldTech Funds to continue work on the Causal Atlas of Ecology.
+- **[06/2026]** PI Kelley receives a **$20k NASA Faculty Research Initiation Grant** for research on causal modeling of remotely sensed behavioral networks in Panama!
+- **[04/2026]** Lots of big development for Zach Holmes (PhD student) this month! First, Zach successfully defended his PhD proposal. He gave a wonderful talk about an ambitious project and then defended his proposal (fielding questions about proposed analysis that I've never seen asked of other students)! Zach also **received a $4,000 Biodiversity Graduate Student Research Enhancement Grant** to study the role of acoustic information on bird-plant interactions in Hawaii! And then, he tells me that three papers that were co-authored during his MS degree at University of Florida were recently published! Congratulations! 
+- **[03/2026]** Michael Castaño (MS student) **successfully defends in Master's Thesis** and will be graduating this semester! Way to go, Michael! Congratulations!!!!
+- **[01/2026]** Zach Holmes (PhD student) **receives word from Titley Scientific that they will support his work** deploying recording units at his field site in Hawaii. Congratulations!
   Michael Castaño (MS student) begins **working on novel applications of AI** in tropical ecosystems (funded by UW School of Computing)
-
----
-
-**[09-12/2025]** PI Patrick Kelley is on sabbatical studying Structural Causal Modeling.
+- **[09-12/2025]** PI Patrick Kelley is on sabbatical studying Structural Causal Modeling.
 
 :::
 
